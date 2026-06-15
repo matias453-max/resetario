@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario </title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Seleccionar una categoría</h2>
+
+        <input type="text" id="buscador" placeholder="Buscar receta...">
+
+        <select id="categoria" size="12">
+            <option value="todos">Todas</option>
+            <option value="pizza">Pizza</option>
+            <option value="postres">Postres</option>
+            <option value="entradas">Entradas</option>
+        </select>
+    </div>
+
+    <div class="cards">
+
+        <div class="card pizza">
+            <button class="favorito"></button>
+            <span class="tag">dificultad Fácil</span>
+
+            <img src="img/pizza margarita.jpg" alt="Pizza">
+
+            <div class="content">
+                <h3>Pizza Margarita</h3>
+                <p>Ingredientes
+220 g. de masa de pizza italiana
+90 g. de queso mozzarella
+Hojas de albahaca fresca
+100 g. de salsa de tomate natural triturado
+Sal (al gusto)
+Una pizca de pimienta negra recién molida
+Aceite de oliva virgen extra</p>
+            </div>
+        </div>
+
+        <div class="card entradas">
+            <button class="favorito"></button>
+            <span class="tag"> dificultad Fácil</span>
+
+            <img src="img/bruscheta.jpg" alt="Bruschetta">
+
+            <div class="content">
+                <h3>Bruschetta</h3>
+                <p>Los ingredientes básicos para hacer bruschettas son:
+Pan tostado: Se utiliza un pan crujiente, como baguette o pan de hoja.
+Tomate: Cortado en cubos pequeños y aliñado con aceite de oliva virgen extra, ajo y albahaca.
+Ajo: Picado y frotado en las rebanadas de pan.
+Aceite de oliva virgen extra: Para rebozar las rebanadas de pan.
+Albahaca: Para dar un toque fresco y picante.
+Además, se pueden añadir otros ingredientes como embutidos, quesos o verduras para personalizar la bruschetta</p>
+            </div>
+        </div>
+
+        <div class="card postres">
+            <button class="favorito"></button>
+            <span class="tag"> dificultad Media</span>
+
+            <img src="img/tacos.jpg" alt="Tacos">
+
+            <div class="content">
+                <h3>Tacos</h3>
+                <p>Los ingredientes básicos para preparar tacos son:
+
+Tortillas: pueden ser de maíz o harina.
+Carne: puede ser de res, pollo, cerdo o pescado.
+Vegetales: como lechuga, tomate, cebolla y cilantro.
+Salsas: como la salsa roja, salsa verde, guacamole o pico de gallo.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
